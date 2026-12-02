@@ -1,3 +1,3 @@
 # (WIP) HDMA-Remote-Sensing-Homeless-Encampment-Detection
 
-### Link To Training Datasets [Google Drive Folder]([https://google.com](https://drive.google.com/drive/u/0/folders/1TqqYstOhIPs7cA9bTP6l3BbgBkuOjQWr)).
+### Link To Training Datasets ([https://google.com](https://drive.google.com/drive/u/0/folders/1TqqYstOhIPs7cA9bTP6l3BbgBkuOjQWr)).
