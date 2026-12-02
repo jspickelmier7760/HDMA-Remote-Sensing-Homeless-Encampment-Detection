@@ -1,3 +1,7 @@
 [submodule "JiachenThesis"]
 	path = JiachenThesis
 	url = https://github.com/jspickelmier7760/JiachenThesis.git
+[submodule "ARCHIVE_JiachenThesis"]
+	path = ARCHIVE_JiachenThesis
+	url = https://github.com/jspickelmier7760/ARCHIVE_JiachenThesis.git
+	branch = main
